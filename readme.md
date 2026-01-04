@@ -5,8 +5,7 @@ The objective is to design a reliable base level machine learning model that can
 under limited data conditions.
 
 **Approach Overview**  
-A lightweight CNN is trained exclusively on oracle symbols. Instead of directly learning fake symbols, the trained CNN is used as a feature extractor. During inference, cosine similarity is computed between the input image features   
-and learned oracle representations, and a confidence threshold is applied to classify symbols as Oracle or Fake.
+A lightweight CNN is trained exclusively on oracle symbols. Instead of directly learning fake symbols, the trained CNN is used as a feature extractor. During inference, cosine similarity is computed between the input image features and learned oracle representations, and a confidence threshold is applied to classify symbols as Oracle or Fake.
 
  **Project Structure**
 
